@@ -1,7 +1,7 @@
 {
   "version": 1,
   "inputs": {
-    "index.html": "e54ed5469b5153d0a793fc107d6bfc7bf911a486ee3f88a09ed7e08c088e469a",
+    "index.html": "30f101455caa4413be590bfaac83e7283824659bc3c8711f4743dd484b57d3d1",
     "발표사진 업스케일 원형.png": "9dae0dc923c85de2020f306dcc394e3f210a06ef948b327dda1a5bc0b387658d",
     "portfolio_qr_code_xl.png": "9499578ff3923f184ac435d478d14415177cd491237d23b23ce7e3a3db48b0b8",
     "resume.config.json": "387403203fa9e22be2d2748e1999f92e6674258329f22189afe303d6eb1ad28d",
@@ -9,7 +9,7 @@
     "scripts/resume-common.mjs": "c80ee697bbacd2b7172fa854ed6eb5e1342a13cfd4a8b547490d18b2bdff9578",
     "package.json": "d2a6f75363a2a370a2a8d407421fba7baf43ddd3489990595c39aec20b4aea34"
   },
-  "pdfSha256": "36a52ff8f5f6d969a6ca30232cffb81ed439d8e4e72f8b203f3b46c6c9f9ac86",
+  "pdfSha256": "3825e2a01e93cfc67dd43ecffbf7254e8c9cfa86bf3f7eabdd0ac34f8ee7209a",
   "pages": 4,
   "print": {
     "format": "A4",
